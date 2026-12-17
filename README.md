@@ -1,2 +1,2 @@
 # FGLRNet
-The relevant code for WavePro will be released upon publication.
+The relevant code for FGLRNet will be released upon publication.
